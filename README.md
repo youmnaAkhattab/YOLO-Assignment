@@ -33,7 +33,7 @@ This repository contains four YOLO-based computer vision subtasks built with Ult
 - **Notebook:** `SubTask4 - Neural Ocean/Youmna_Awad_neural_ocean_detection.ipynb`
 - **Dataset:** Roboflow `neural-ocean / neural_ocean`, version 3
 - **Model:** YOLO11s, 60 epochs, image size 832, SGD, patience 10
-- **Weights:** `best.pt`, `last.pt` ([download](PUT_DRIVE_LINK_HERE) if not included in the folder)
+- **Weights:** `best.pt`, `last.pt` 
 - **Test images and predictions:** shown inside the notebook
 
 
