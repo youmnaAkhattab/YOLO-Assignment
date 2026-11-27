@@ -9,14 +9,14 @@ This repository contains four YOLO-based computer vision subtasks built with Ult
 ---
 
 ## Subtask 1: Fire and Smoke Detection
-- **Notebook:** `SubTask1 - Fire Smoke Detection/Youmna_Awad_fire_smoke_detection (2).ipynb`
+- **Notebook:** `Youmna_Awad_fire_smoke_detection (2).ipynb`
 - **Dataset:** Roboflow `gfo-fc1de / fire-and-smoke-detector-yykya`, version 14 (classes: fire, smoke)
 - **Model:** YOLO11n, image size 640, 50 epochs
 - **Input video:** [Watch / download](https://drive.google.com/file/d/1XGtoOXfaaQhojBiJjZork7o9XY9cdw3T/view?usp=drive_link)
 - **Output video (predictions):** [Watch / download](https://drive.google.com/file/d/1QMKNuiLPGFGvyzva2hhD8JZ85xiM6tsE/view?usp=drive_link)
 
 ## Subtask 2: Object Counting in Video
-- **Notebook:** `SubTask2 - Object Counting/Youmna_Awad_object_counting (1).ipynb`
+- **Notebook:** `Youmna_Awad_object_counting (1).ipynb`
 - **Model:** pretrained YOLO11n (COCO) with Ultralytics `ObjectCounter`
 - **Counting line:** (x1, y1) = (0, 648), (x2, y2) = (1920, 648)
 - **Final count:** IN = 9, OUT = 60
@@ -24,13 +24,13 @@ This repository contains four YOLO-based computer vision subtasks built with Ult
 - **Output video:** [Watch / download](https://drive.google.com/file/d/1M0xTYr2zfT5QUt69ZhRi8A7xX1pNSrgL/view?usp=drive_link)
 
 ## Subtask 3: VisionEye Object Mapping
-- **Notebook:** `SubTask3 - VisionEye/Youmna_Awad_visioneye_mapping.ipynb`
+- **Notebook:** `Youmna_Awad_visioneye_mapping.ipynb`
 - **Model:** YOLO11n, selected classes: person, car
 - **Input video:** [Watch / download](https://drive.google.com/file/d/19ucyrH_pGoCuYqdAaz0ueL7BU4DPd_V9/view?usp=drive_link)
 - **Output video:** [Watch / download](https://drive.google.com/file/d/13OUKHGKWT2noTD9oC9rzgLZZc5Naw-sM/view?usp=drive_link)
 
 ## Subtask 4: Custom Detection on the Neural Ocean Dataset
-- **Notebook:** `SubTask4 - Neural Ocean/Youmna_Awad_Neural_Ocean_Detection.ipynb`
+- **Notebook:** `Youmna_Awad_Neural_Ocean_Detection.ipynb`
 - **Dataset:** Roboflow `neural-ocean / neural_ocean`, version 3
 - **Model:** YOLO11s, 60 epochs, image size 832, SGD, patience 10
 - **Weights:** `best.pt`, `last.pt` 
