@@ -12,8 +12,8 @@ This repository contains four YOLO-based computer vision subtasks built with Ult
 - **Notebook:** `SubTask1 - Fire Smoke Detection/Youmna_Awad_fire_smoke_detection.ipynb`
 - **Dataset:** Roboflow `gfo-fc1de / fire-and-smoke-detector-yykya`, version 14 (classes: fire, smoke)
 - **Model:** YOLO11n, image size 640, 50 epochs
-- **Input video:** [Watch / download](https://drive.google.com/drive/folders/1jcA-Z_6BpFL7XiGPz6Va9bySjM6vPLcU?usp=drive_link)
-- **Output video (predictions):** [Watch / download](https://drive.google.com/drive/folders/1SAEkKSUPIrtqpnCY4XLLcR9XlJYaf_g4?usp=drive_link)
+- **Input video:** [Watch / download](https://drive.google.com/file/d/1XGtoOXfaaQhojBiJjZork7o9XY9cdw3T/view?usp=drive_link)
+- **Output video (predictions):** [Watch / download](https://drive.google.com/file/d/1QMKNuiLPGFGvyzva2hhD8JZ85xiM6tsE/view?usp=drive_link)
 
 ## Subtask 2: Object Counting in Video
 - **Notebook:** `SubTask2 - Object Counting/Youmna_Awad_object_counting.ipynb`
